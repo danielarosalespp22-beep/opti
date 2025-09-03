@@ -1,0 +1,19 @@
+{
+  "name": "vinc-ultra",
+  "version": "1.0.0",
+  "description": "Plataforma para visualizar, llenar y enviar por correo documentos de vinculación.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.13",
+    "pdf-lib": "^1.17.1"
+  }
+}

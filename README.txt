@@ -1,0 +1,1 @@
+Agrega aquí tu PDF oficial renombrado como formato_base.pdf
